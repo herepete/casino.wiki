@@ -6,6 +6,7 @@ A simple game where you start off with £100
 and you can either bet on
 
 1 player high or lower
+
 2 bet the horses
 
 with option 1 you can choose how much you want to bet and then you can guess if the second number is going to be higher or lower than the first number (you are told the first number)
